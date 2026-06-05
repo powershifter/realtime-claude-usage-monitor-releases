@@ -6,6 +6,29 @@
     <description>PS Claude Usage Monitor release feed</description>
     <language>en</language>
     <item>
+      <title>PS Claude Usage Monitor 0.1.5</title>
+      <pubDate>Fri, 05 Jun 2026 03:34:21 +0000</pubDate>
+      <sparkle:version>0.1.5</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h1>PS Claude Usage Monitor 0.1.5</h1>
+<h2>What's new</h2>
+<ul>
+<li><strong>No more "unidentified developer" warning.</strong> This build is signed with an Apple Developer ID and notarized by Apple, so a fresh download just opens. No more right-click → Open, no Gatekeeper roadblock -- download the DMG, drag the app to Applications, launch it normally.</li>
+<li><strong>The DMG itself is notarized too.</strong> Earlier builds could still warn when you mounted the downloaded disk image. The disk image is now notarized and stapled as well, so the whole download-to-launch path is clean -- even offline on first open.</li>
+<li><strong>No functional changes.</strong> The usage display, fetching, login flow, Keychain handling, and auto-update are identical to v0.1.4. This release is purely about a friction-free install.</li>
+</ul>
+<h2>Requirements</h2>
+<p>macOS 13 (Ventura) or later. Universal binary (Apple Silicon and Intel).</p>
+<h2>Install</h2>
+<p>Existing v0.1.4 users: do nothing. Sparkle will download and install this version in the background the next time it checks; new versions land on the next quit/launch.</p>
+<p>Fresh install: download the DMG below, open it, and drag <code class="notranslate">ps-ccusage-monitor.app</code> to your Applications folder, then launch it. On first launch, log into your Claude account in the embedded browser. Your session is stored securely in macOS Keychain.</p>
+<p>No right-click → Open needed -- this build is signed with an Apple Developer ID and notarized, so it launches like any other app.</p>
+      ]]></description>
+      <enclosure url="https://github.com/powershifter/realtime-claude-usage-monitor-releases/releases/download/v0.1.5/ps-ccusage-monitor-0.1.5.dmg" sparkle:edSignature="LMgrBCiOvc24rnTsnnYdBSFbt04ClHBAb1REjelTcmy08xUmdb9tGqRKs28RgZOEBYDkbLEC8+mm2HSu/zYFBw==" length="1565364" type="application/octet-stream" />
+    </item>
+    <item>
       <title>PS Claude Usage Monitor 0.1.4</title>
       <pubDate>Tue, 12 May 2026 03:42:04 +0000</pubDate>
       <sparkle:version>0.1.4</sparkle:version>
