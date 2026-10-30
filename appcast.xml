@@ -6,6 +6,38 @@
     <description>PS Claude Usage Monitor release feed</description>
     <language>en</language>
     <item>
+      <title>PS Claude Usage Monitor 0.2.1</title>
+      <pubDate>Fri, 30 Oct 2026 04:12:40 +0000</pubDate>
+      <sparkle:version>0.2.1</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/cnewfeldt/realtime-claude-usage-monitor-releases/releases/tag/v0.2.1</link>
+      <sparkle:informationalUpdate>
+        <sparkle:belowVersion>0.2.0</sparkle:belowVersion>
+      </sparkle:informationalUpdate>
+      <description><![CDATA[
+<h1>PS Claude Usage Monitor 0.2.1</h1>
+<h2>What's new</h2>
+<ul>
+<li><strong>Email login works again.</strong> claude.ai added a hidden bot check to its login page that the app's embedded browser was blocking, so signing in with your email failed. The check now loads and login completes normally.</li>
+<li><strong>Only one copy runs at a time.</strong> Launching a second copy (for example an old build left in Downloads) no longer puts two icons in the menu bar. Launch at Login is only registered by the copy in Applications.</li>
+</ul>
+<p>This release also includes everything from 0.2.0, which was not published on its own:</p>
+<ul>
+<li><strong>Per-model weekly usage is back and correct.</strong> The "Weekly - Sonnet only" row had been stuck at 0% since Anthropic changed how usage is reported. The app now reads the new limits list, so the row is named and driven by what your plan actually tracks -- today that's "Weekly - Fable". When Anthropic changes the model again, the row follows without an app update.</li>
+<li><strong>Extra usage bar fixed.</strong> Extra-usage percentage and amount now come from the same usage response as everything else, in your account's own currency (CAD shows as CAD). The bar was previously stuck at 0%. One fewer network request every 5 minutes, too.</li>
+<li><strong>Team accounts.</strong> Login now picks the organisation that actually has plan limits -- a personal Pro/Max plan or a Team seat -- instead of whichever the API lists first. API-only console orgs are ignored. If you have more than one (for example a personal Max plan and a Team seat), a new <strong>Account</strong> submenu lets you switch, and your choice is remembered across logouts.</li>
+<li><strong>Clearer messages.</strong> A Team member without an assigned seat is told so at login instead of getting a generic failure. If your seat is revoked while logged in, the menu bar shows the warning triangle and the menu says "No plan limits for this account" rather than 0% everywhere.</li>
+</ul>
+<h2>Requirements</h2>
+<p>macOS 13 (Ventura) or later. Universal binary (Apple Silicon and Intel).</p>
+<h2>Install</h2>
+<p><strong>Updating from 0.1.x: this one is a manual update.</strong> The app has moved to a new developer account and bundle ID, and auto-update can't cross that boundary. Quit the old version, download the DMG below, drag <code class="notranslate">ps-ccusage-monitor.app</code> to Applications to replace it, launch it, and log in again (your Claude session and display-style choice don't carry over; nothing else is affected). From here on, updates are automatic again.</p>
+<p>Fresh install: download the DMG below, open it, and drag <code class="notranslate">ps-ccusage-monitor.app</code> to your Applications folder, then launch it. On first launch, log into your Claude account in the embedded browser. Your session is stored securely in macOS Keychain. This build is signed with an Apple Developer ID and notarized, so it launches like any other app.</p>
+      ]]></description>
+      <enclosure url="https://github.com/cnewfeldt/realtime-claude-usage-monitor-releases/releases/download/v0.2.1/ps-ccusage-monitor-0.2.1.dmg" sparkle:edSignature="fJqpNBbnA7Jz7naaYZhJzhkHbVBE1edaeR/uhsgzG/gFZorEQbLo+hp0HniEBo17WklliPBzQapNbV7dKzV6AQ==" length="1599769" type="application/octet-stream" />
+    </item>
+    <item>
       <title>PS Claude Usage Monitor 0.1.5</title>
       <pubDate>Fri, 05 Jun 2026 03:34:21 +0000</pubDate>
       <sparkle:version>0.1.5</sparkle:version>
